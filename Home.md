@@ -18,6 +18,6 @@ What does the current solution offer?
 7. Implementation of dialogs through declarative navigation. No more showing dialogs from the navigator and mixing anonymous imperative dialogs with declarative navigation.
 8. Preserve and display the entire navigation tree in the URL and deep links, not just the active route!
 9. Clear debugging and the representation of the state as a string will simplify development.
-10. Concurrency support out of the box.
+10. Concurrency support a out of the box.
 
 With a declarative approach, the only limit is your imagination!
