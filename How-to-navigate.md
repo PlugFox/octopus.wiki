@@ -1,4 +1,5 @@
 Use the `context.octopus.setState((state) => ...)` method as a basic navigation method.
+
 And realize any navigation logic inside the callback as you please.
 
 ```dart
