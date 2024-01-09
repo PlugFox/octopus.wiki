@@ -1,4 +1,4 @@
-## Set up your routes
+### Set up your routes
 
 You can use an enum, make a few sealed classes, or both.
 This doesn't matter. A recommended and simple way is to get started with enums.
@@ -32,7 +32,7 @@ enum Routes with OctopusRoute {
 
 ---
 
-## Create an Octopus instance
+### Create an Octopus instance
 
 Create a router instance.
 During `main` initialization or state of the root `App` widget.
@@ -50,7 +50,7 @@ router = Octopus(
 
 ---
 
-## Pass configuration 
+### Pass configuration 
 
 Add configuration from `Octopus.config` to the `WidgetApp.router` constructor.
 
