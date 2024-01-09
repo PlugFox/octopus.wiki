@@ -3,7 +3,7 @@
 You can use an enum, make a few sealed classes, or both.
 This doesn't matter. A recommended and simple way is to get started with enums.
 Override a `builder` function to link your nodes and widgets.
-Optionally set up a "title" field for any route.
+Optionally, set up a "title" field for any route.
 
 ```dart
 enum Routes with OctopusRoute {
@@ -30,3 +30,26 @@ enum Routes with OctopusRoute {
 
 ## Create an Octopus instance
 
+Create a router instance.
+During `main` initialization or at state of root `App` widget.
+To do so, pass a list of all possible routes.
+Optionally, set a `defaultRoute` as a route by default.
+
+```dart
+router = Octopus(
+  routes: Routes.values,
+  defaultRoute: Routes.home,
+);
+```
+
+## Pass configuration 
+
+Add configuration from `Octopus.config` to the `WidgetApp.router` constructor.
+
+```dart
+MaterialApp.router(
+  routerConfig: router.config,
+)
+```
+
+That's all.
