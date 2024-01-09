@@ -30,6 +30,8 @@ enum Routes with OctopusRoute {
 
 [Example](https://github.com/PlugFox/octopus/blob/master/example/lib/src/common/router/routes.dart)
 
+---
+
 2. Create an Octopus instance
 
 Create a router instance.
@@ -46,6 +48,8 @@ router = Octopus(
 
 [Example](https://github.com/PlugFox/octopus/blob/master/example/lib/src/common/router/router_state_mixin.dart)
 
+---
+
 3. Pass configuration 
 
 Add configuration from `Octopus.config` to the `WidgetApp.router` constructor.
@@ -58,4 +62,3 @@ MaterialApp.router(
 
 [Example](https://github.com/PlugFox/octopus/blob/master/example/lib/src/common/widget/app.dart)
 
-That's all.
