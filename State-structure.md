@@ -79,6 +79,6 @@ Each component of that tree has a `List<OctopusNode> children` for children node
 States have arguments, too; it's your global arguments.
 Each node also has a name; by this name, you can identify this node and link it with your routes table.
 
-If we try to represent this state as a location string, we got something like that:
+If we try to represent this state as a location string, we get something like that:
 `/home/shop/.catalog-tab/..catalog/..category~id=electronics/..category~id=smartphones/..product~id=3/.basket-tab/..basket/..checkout?shop=catalog`
 
