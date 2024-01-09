@@ -1,4 +1,4 @@
-## Set up your routes
+1. Set up your routes
 
 You can use an enum, make a few sealed classes, or both.
 This doesn't matter. A recommended and simple way is to get started with enums.
@@ -28,7 +28,9 @@ enum Routes with OctopusRoute {
 }
 ```
 
-## Create an Octopus instance
+[Example](https://github.com/PlugFox/octopus/blob/master/example/lib/src/common/router/routes.dart)
+
+2. Create an Octopus instance
 
 Create a router instance.
 During `main` initialization or at state of root `App` widget.
@@ -42,7 +44,9 @@ router = Octopus(
 );
 ```
 
-## Pass configuration 
+[Example](https://github.com/PlugFox/octopus/blob/master/example/lib/src/common/router/router_state_mixin.dart)
+
+3. Pass configuration 
 
 Add configuration from `Octopus.config` to the `WidgetApp.router` constructor.
 
@@ -51,5 +55,7 @@ MaterialApp.router(
   routerConfig: router.config,
 )
 ```
+
+[Example](https://github.com/PlugFox/octopus/blob/master/example/lib/src/common/widget/app.dart)
 
 That's all.
